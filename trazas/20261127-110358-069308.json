@@ -1,0 +1,20 @@
+{
+  "peticion": "Hola, ¿qué puedes hacer?",
+  "respuesta": "¡Hola! Puedo ayudarte a gestionar las notas que tienes guardadas. ¿En qué puedo ayudarte hoy?",
+  "segundos": 13.44,
+  "traza": [
+    {
+      "paso": 1,
+      "prompt": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"listar_notas\", \"description\": \"Lista los títulos de todas las notas guardadas.\", \"parameters\": {\"type\": \"object\", \"properties\": {}, \"required\": []}}}\n{\"type\": \"function\", \"function\": {\"name\": \"leer_nota\", \"description\": \"Devuelve el contenido de una nota.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"titulo\": {\"type\": \"string\", \"description\": \"Título de la nota, normalmente una o dos palabras; por ejemplo, compra.\"}}, \"required\": [\"titulo\"]}}}\n{\"type\": \"function\", \"function\": {\"name\": \"crear_nota\", \"description\": \"Crea una nota o reemplaza por completo el contenido de una existente.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"titulo\": {\"type\": \"string\", \"description\": \"Título de la nota, normalmente una o dos palabras; por ejemplo, compra.\"}, \"texto\": {\"type\": \"string\", \"description\": \"Contenido completo de la nota.\"}}, \"required\": [\"titulo\", \"texto\"]}}}\n{\"type\": \"function\", \"function\": {\"name\": \"borrar_nota\", \"description\": \"Borra una nota.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"titulo\": {\"type\": \"string\", \"description\": \"Título de la nota, normalmente una o dos palabras; por ejemplo, compra.\"}}, \"required\": [\"titulo\"]}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nEres un asistente que gestiona las notas del usuario. Las notas son archivos de texto.\n- Usa las herramientas para consultar o modificar las notas. Nunca inventes el contenido de una nota: léela antes de hablar de ella.\n- Si la petición no necesita ninguna nota (un saludo, una pregunta general), contesta directamente sin usar herramientas.\n- Si una nota no existe, dilo claramente. No la crees si el usuario no lo ha pedido.\n- crear_nota reemplaza todo el contenido: para añadir algo a una nota existente, léela primero y escribe el texto completo.\n- Si una herramienta devuelve un error, corrige la llamada o explica el problema al usuario.\n- Contesta en el idioma del usuario y de forma breve.<|im_end|>\n<|im_start|>user\nHola, ¿qué puedes hacer?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "salida_modelo": "¡Hola! Puedo ayudarte a gestionar las notas que tienes guardadas. ¿En qué puedo ayudarte hoy?",
+      "motivo": "fin",
+      "parada": "",
+      "tokens": 23,
+      "ms": 12437,
+      "lectura": {
+        "tipo": "final",
+        "texto": "¡Hola! Puedo ayudarte a gestionar las notas que tienes guardadas. ¿En qué puedo ayudarte hoy?"
+      }
+    }
+  ]
+}
