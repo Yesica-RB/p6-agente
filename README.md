@@ -2,6 +2,8 @@
 
 Sistemas Interactivos Inteligentes · Unidad V
 
+**🎬 Vídeo de la defensa:** [https://drive.google.com/file/d/17jVTS01wzeuSPXe3FHt1C-2g9dXESnJz/view?usp=share_link](https://drive.google.com/file/d/17jVTS01wzeuSPXe3FHt1C-2g9dXESnJz/view?usp=share_link)
+
 Asistente de notas para el terminal. Un LLM local, usado **en modo completar texto** (endpoint `/completion`),
 lista, lee, crea, reescribe, renombra y borra notas (archivos `.txt` de una carpeta) a petición del usuario.
 El harness construye el texto en el formato del modelo, lee las llamadas que escribe, las valida, pide
